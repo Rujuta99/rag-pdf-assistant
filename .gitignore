@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Streamlit and cache files
+.streamlit/
+
+# FAISS or other local data
+*.faiss
+index/
+data/
+uploads/
+
+# macOS
+.DS_Store
